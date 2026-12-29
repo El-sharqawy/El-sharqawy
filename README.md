@@ -8,7 +8,7 @@ I enjoy low-level systems, rendering pipelines, and building tools that make wor
 ## 🔧 What I’m building
 
 ### 🐺 AnubisEngine
-A modular C++ / OpenGL engine with:
+A modular C++ / OpenGL-Vulkan engine with:
 
 - **Engine core** – memory, logging, input, windowing, scene, physics, and rendering systems
 - **Sandbox** – a minimal executable for testing engine features
