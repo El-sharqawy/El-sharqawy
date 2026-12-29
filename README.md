@@ -18,6 +18,7 @@ Tech highlights:
 
 - C++20, CMake
 - OpenGL (via glad)
+- Vulkan
 - stb_image, Assimp, Python embedding
 - Custom terrain system, font/text rendering, and UI (Novus)
 
